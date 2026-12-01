@@ -1,6 +1,6 @@
 # cyber-security-portfolio
 
-보안 실습물과 프로젝트 정리
+보안 실습물 및 프로젝트 정리
 
 ## 프로젝트
 
