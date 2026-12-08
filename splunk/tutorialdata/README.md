@@ -10,8 +10,8 @@ Splunk 튜토리얼 데이터로 웹·인증 로그의 이상 징후를 탐지�
 | sourcetype | 내용 |
 | --- | --- |
 | `access_combined_wcookie` | 웹 서버 3대 접속 로그 (상품 조회, 장바구니, 구매) |
-| `secure` | 메일 서버 SSH 로그인 성공·실패 |
-| `vendor_sales` | 외부 판매처 거래 기록 |
+| `www1/secure` | 메일 서버 SSH 로그인 성공·실패 |
+| `vendor_sales/vendor_sales` | 외부 판매처 거래 기록 |
 
 - **목표**: _(작성 예정)_
 
