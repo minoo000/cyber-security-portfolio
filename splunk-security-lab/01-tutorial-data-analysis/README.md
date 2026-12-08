@@ -5,7 +5,7 @@ Splunk 튜토리얼 데이터로 웹·인증 로그의 이상 징후를 탐지�
 ## 1. 프로젝트 개요
 
 - **도구**: Splunk Enterprise 10.6 (SPL)
-- **데이터**: 가상의 게임 웹쇼핑몰 **Buttercup Games**의 7일 치 운영 로그 (`index=main`)
+- **데이터**: 가상의 게임 웹쇼핑몰 **Buttercup Games**의 7일 치 운영 로그 (`index=book`)
 
 | sourcetype | 내용 |
 | --- | --- |
