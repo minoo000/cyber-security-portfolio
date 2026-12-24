@@ -81,11 +81,6 @@ REPORT-sysmon = sysmon-eventid, ..., sysmon-data, ...
 
 ![Sysmon EventCode](../assets/00-sysmon-eventcode.png)
 
-**교훈**
-- 표본에 없어도 데이터에는 있을 수 있음
-- 판정은 검색 완료(✓) 후 진행
-- 진행 중 화면은 중간 결과
-
 ## 4. 필드 매핑
 
 **방식**

@@ -13,7 +13,10 @@
 | 단계 | 문서 | 상태 |
 | --- | --- | --- |
 | 0. 데이터 점검과 정규화 | [00-data-check](investigation/00-data-check.md) | ✅ |
-| 1. 사고 조사 (정찰 → 초기 침투 → 설치·실행 → 변조) | `investigation/` | 진행 예정 |
+| 1-1. 정찰 | [01-recon](investigation/01-recon.md) | ✅ |
+| 1-2. 초기 침투 | [02-initial-access](investigation/02-initial-access.md) | ✅ |
+| 1-3. 설치·실행 | `investigation/` | 진행 예정 |
+| 1-4. 변조 | `investigation/` | 예정 |
 | 2. 탐지 룰 3개 | `detections/` | 예정 |
 | 3. 탐지 대시보드 | `dashboards/` | 예정 |
 | 4. 침해사고 보고서 | `report/` | 예정 |
