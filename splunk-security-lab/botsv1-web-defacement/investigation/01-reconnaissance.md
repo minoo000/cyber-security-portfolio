@@ -48,7 +48,7 @@ index=botsv1 earliest=0 sourcetype=stream:http site="imreallynotbatman.com"
 | User-Agent | 공격 문자열 다수 | `Python-urllib/2.7` |
 | 활동 시간 (KST) | 06:36:45 ~ 07:22:27 | 06:45:09 ~ 06:46:53 |
 
-![IP별 행동 비교](../assets/01-recon-ip-profile.png)
+![IP별 행동 비교](../assets/01-reconnaissance-ip-profile.png)
 
 - 23.22.63.114 활동 시간은 `site="imreallynotbatman.com"` 조건 기준
 - IP 직접 접속 요청까지 포함하면 07:21:34까지 활동 (→ [02-initial-access](02-initial-access.md) 5번)
@@ -94,7 +94,7 @@ index=botsv1 earliest=0 sourcetype=suricata src_ip=40.80.148.42 event_type=alert
 - 경보만 발생, 차단·대응 없음
 - 추정: IDS 모드라면 차단 불가 구조 → 대응 공백 문제
 
-![경보 조치](../assets/01-recon-suricata-action.png)
+![경보 조치](../assets/01-reconnaissance-suricata-action.png)
 
 ## 4. 빈칸 확인: src_ip 없는 1,031건
 

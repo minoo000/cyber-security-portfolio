@@ -13,7 +13,7 @@
 | 단계 | 문서 | 상태 |
 | --- | --- | --- |
 | 0. 데이터 점검과 정규화 | [00-data-check](investigation/00-data-check.md) | ✅ |
-| 1-1. 정찰 | [01-recon](investigation/01-recon.md) | ✅ |
+| 1-1. 정찰 | [01-reconnaissance](investigation/01-reconnaissance.md) | ✅ |
 | 1-2. 초기 침투 | [02-initial-access](investigation/02-initial-access.md) | ✅ |
 | 1-3. 설치·실행 | `investigation/` | 진행 예정 |
 | 1-4. 변조 | `investigation/` | 예정 |
